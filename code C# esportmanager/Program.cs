@@ -14,5 +14,5 @@ if (string.IsNullOrWhiteSpace(nomDuJoueur))
 Console.WriteLine ($"Bienvenue dans la folle aventure d'Esport Manager {nomDuJoueur} !!");
 Console.WriteLine("VSY");
 
-
+// test wola
 

@@ -14,7 +14,7 @@ Le nom de notre structure ESport s'appelle la Crackhead Corp.
 | Membre | Rôle | Compte GitHub |
 |-|-|-|
 | ThéoBG | DEV / Vérif code | tgrusonbellou-max |
-| | | |
+| Betclic | C#| 22Careless |
 
 ## Lancer le projet
 
