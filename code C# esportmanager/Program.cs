@@ -93,6 +93,58 @@ CREATE TABLE IF NOT EXISTS Maitrise(
 );";
 createTables.ExecuteNonQuery();
 
+var insertAgents = connection.CreateCommand();
+insertAgents.CommandText = @"
+    INSERT OR IGNORE INTO Agent (id_agent, nom_agent, class) VALUES
+    (1, 'Brimstone', 'Contrôleur'),
+    (2, 'Viper', 'Contrôleur'),
+    (3, 'Omen', 'Contrôleur'),
+    (4, 'Killjoy', 'Sentinelle'),
+    (5, 'Cypher', 'Sentinelle'),
+    (6, 'Sova', 'Initiateur'),
+    (7, 'Sage', 'Sentinelle'),
+    (8, 'Phoenix', 'Duelliste'),
+    (9, 'Jett', 'Duelliste'),
+    (10, 'Reyna', 'Duelliste'),
+    (11, 'Raze', 'Duelliste'),
+    (12, 'Breach', 'Initiateur'),
+    (13, 'Skye', 'Initiateur'),
+    (14, 'Yoru', 'Duelliste'),
+    (15, 'Astra', 'Contrôleur'),
+    (16, 'KAY/O', 'Initiateur'),
+    (17, 'Chamber', 'Sentinelle'),
+    (18, 'Neon', 'Duelliste'),
+    (19, 'Fade', 'Initiateur'),
+    (20, 'Harbor', 'Contrôleur'),
+    (21, 'Gekko', 'Initiateur'),
+    (22, 'Deadlock', 'Sentinelle'),
+    (23, 'Iso', 'Duelliste'),
+    (24, 'Clove', 'Contrôleur'),
+    (25, 'Vyse', 'Sentinelle'),
+    (26, 'Tejo', 'Initiateur'),
+    (27, 'Waylay', 'Duelliste'),
+    (28, 'Hush', 'Duelliste');
+";
+insertAgents.ExecuteNonQuery();
+
+var insertClubs = connection.CreateCommand();
+insertClubs.CommandText = @"
+    INSERT OR IGNORE INTO Club (id_club, nom, pays_origine, annee_creation, budget_actuel, level) VALUES
+    (1, 'Fnatic', 'Royaume-Uni', 2004, 250000, 1),
+    (2, 'Team Vitality', 'France', 2013, 250000, 1),
+    (3, 'Team Heretics', 'Espagne', 2016, 250000, 1),
+    (4, 'Karmine Corp', 'France', 2020, 250000, 1),
+    (5, 'Team Liquid', 'Pays-Bas', 2000, 250000, 1),
+    (6, 'FUT Esports', 'Turquie', 2016, 250000, 1),
+    (7, 'NAVI', 'Ukraine', 2009, 250000, 1),
+    (8, 'BBL Esports', 'Turquie', 2020, 250000, 1),
+    (9, 'Gentle Mates', 'France', 2023, 250000, 1),
+    (10, 'GIANTX', 'Espagne', 2008, 250000, 1),
+    (11, 'KOI', 'Espagne', 2021, 250000, 1),
+    (12, 'Apeks', 'Norvège', 2017, 250000, 1);
+";
+insertClubs.ExecuteNonQuery();
+
 
 string nomDuJoueur;
 
